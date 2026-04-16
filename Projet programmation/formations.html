@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formations – EFREI Département Informatique</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+    <div class="header-inner">
+         <img src="img/Logo_efrei.png" alt="Logo_efrei" class="logo-image" height="40" />
+            <div class="logo-texte">
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="formations.html">Formations</a>
+            <a href="enseignants.html">Enseignants</a>
+            <a href="contact.html">Contact</a>
+            <a href="apropos.html">À Propos</a>
+        </nav>
+        <button class="burger" aria-label="Ouvrir le menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<!-- HÉRO PAGE -->
+<div class="page-hero">
+    <div class="page-hero-inner">
+        <h1>Nos <span>Formations</span></h1>
+        <p>Du Bachelor au cycle ingénieur – une offre complète pour devenir expert du numérique</p>
+    </div>
+</div>
+
+<!-- ONGLETS + CONTENUS -->
+<section>
+    <div class="section-inner">
+
+        <!-- Boutons onglets -->
+        <div class="onglets">
+            <button class="onglet-btn actif" data-onglet="onglet-bachelors">🎓 Bachelors (Bac+3)</button>
+            <button class="onglet-btn" data-onglet="onglet-ingenieur">⚙️ Cycle Ingénieur (Bac+5)</button>
+            <button class="onglet-btn" data-onglet="onglet-admissions">📋 Admissions</button>
+        </div>
+
+        <!-- ---- BACHELORS ---- -->
+        <div id="onglet-bachelors" class="contenu-onglet actif">
+
+            <!-- Accordéon 1 -->
+            <div class="accord-item">
+                <div class="accord-titre">
+                    <span>💻</span>
+                    <h3>Bachelor Informatique – Grade de Licence</h3>
+                    <span class="badge">Bac+3</span>
+                    <span class="accord-fleche">▼</span>
+                </div>
+                <div class="accord-corps ouvert">
+                    <p>Formation généraliste préparant aux métiers du développement logiciel, de l'administration systèmes et du conseil SI. Disponible en initiale et alternance.</p>
+
+                    <div class="tableau-conteneur">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Semestre</th>
+                                    <th>Matières principales</th>
+                                    <th>ECTS</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>S1</td>
+                                    <td>Algorithmique, Programmation C, Mathématiques, Architecture des systèmes</td>
+                                    <td>30</td>
+                                </tr>
+                                <tr>
+                                    <td>S2</td>
+                                    <td>Java, Bases de données, Réseaux, Développement Web (HTML/CSS/JS)</td>
+                                    <td>30</td>
+                                </tr>
+                                <tr>
+                                    <td>S3</td>
+                                    <td>Développement Web &amp; Mobile, Systèmes d'exploitation, Cybersécurité</td>
+                                    <td>30</td>
+                                </tr>
+                                <tr>
+                                    <td>S4–S6</td>
+                                    <td>IA, Cloud Computing, Gestion de projet, Stage / Alternance 6 mois</td>
+                                    <td>90</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div style="margin-top: 16px;">
+                        <p><strong>Débouchés :</strong></p>
+                        <div class="tags-debouches">
+                            <span>Développeur Full-Stack</span>
+                            <span>Administrateur Systèmes</span>
+                            <span>Consultant SI</span>
+                            <span>Analyste Programmeur</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Accordéon 2 -->
+            <div class="accord-item">
+                <div class="accord-titre">
+                    <span>🔒</span>
+                    <h3>Bachelor Cybersécurité &amp; Réseaux</h3>
+                    <span class="badge">Bac+3</span>
+                    <span class="accord-fleche">▼</span>
+                </div>
+                <div class="accord-corps">
+                    <p>Spécialisation dédiée à la protection des systèmes d'information, la gestion des risques et la sécurité réseau. Partenariats avec l'ANSSI.</p>
+
+                    <div class="tableau-conteneur">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Module</th>
+                                    <th>Contenu</th>
+                                    <th>Volume horaire</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Sécurité Réseaux</td>
+                                    <td>Firewalls, VPN, IDS/IPS, protocoles sécurisés</td>
+                                    <td>60h</td>
+                                </tr>
+                                <tr>
+                                    <td>Cryptographie</td>
+                                    <td>Chiffrement symétrique / asymétrique, PKI</td>
+                                    <td>40h</td>
+                                </tr>
+                                <tr>
+                                    <td>Hacking Éthique</td>
+                                    <td>Pentest, vulnérabilités, CTF, rapports d'audit</td>
+                                    <td>80h</td>
+                                </tr>
+                                <tr>
+                                    <td>Droit &amp; Conformité</td>
+                                    <td>RGPD, ISO 27001, gestion des incidents</td>
+                                    <td>30h</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div style="margin-top: 16px;">
+                        <p><strong>Débouchés :</strong></p>
+                        <div class="tags-debouches">
+                            <span>Analyste SOC</span>
+                            <span>Ingénieur Sécurité</span>
+                            <span>Pentesteur</span>
+                            <span>RSSI junior</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Accordéon 3 -->
+            <div class="accord-item">
+                <div class="accord-titre">
+                    <span>🌐</span>
+                    <h3>Bachelor Développeur Web &amp; IA</h3>
+                    <span class="badge">Bac+3</span>
+                    <span class="accord-fleche">▼</span>
+                </div>
+                <div class="accord-corps">
+                    <p>Formation orientée pratique pour maîtriser les technologies web modernes et intégrer l'Intelligence Artificielle dans les applications.</p>
+
+                    <div class="tableau-conteneur">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Module</th>
+                                    <th>Technologies</th>
+                                    <th>Volume horaire</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Front-end</td>
+                                    <td>HTML5, CSS3, JavaScript, Responsive Design</td>
+                                    <td>80h</td>
+                                </tr>
+                                <tr>
+                                    <td>Back-end</td>
+                                    <td>Node.js, PHP, Python, REST API</td>
+                                    <td>80h</td>
+                                </tr>
+                                <tr>
+                                    <td>IA Appliquée</td>
+                                    <td>Python, scikit-learn, intégration API IA</td>
+                                    <td>60h</td>
+                                </tr>
+                                <tr>
+                                    <td>DevOps</td>
+                                    <td>Git, Docker, déploiement Cloud</td>
+                                    <td>40h</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div style="margin-top: 16px;">
+                        <p><strong>Débouchés :</strong></p>
+                        <div class="tags-debouches">
+                            <span>Développeur Web Full-Stack</span>
+                            <span>Développeur Mobile</span>
+                            <span>Intégrateur Web</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ---- CYCLE INGÉNIEUR ---- -->
+        <div id="onglet-ingenieur" class="contenu-onglet">
+
+            <div class="accord-item">
+                <div class="accord-titre">
+                    <span>🧠</span>
+                    <h3>Data Science &amp; Intelligence Artificielle</h3>
+                    <span class="badge">Bac+5</span>
+                    <span class="accord-fleche">▼</span>
+                </div>
+                <div class="accord-corps ouvert">
+                    <p>Formez-vous aux métiers de la donnée : analyse, modélisation, déploiement de modèles d'apprentissage automatique en production.</p>
+
+                    <div class="tableau-conteneur">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Spécialité</th>
+                                    <th>Outils &amp; technologies</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Machine Learning</td>
+                                    <td>Python, scikit-learn, TensorFlow, PyTorch</td>
+                                </tr>
+                                <tr>
+                                    <td>Big Data</td>
+                                    <td>Spark, Hadoop, Kafka, bases NoSQL</td>
+                                </tr>
+                                <tr>
+                                    <td>MLOps</td>
+                                    <td>MLflow, Docker, Kubernetes, CI/CD</td>
+                                </tr>
+                                <tr>
+                                    <td>Projet Fin d'Études</td>
+                                    <td>6 mois en entreprise ou laboratoire</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div style="margin-top: 16px;">
+                        <p><strong>Débouchés :</strong></p>
+                        <div class="tags-debouches">
+                            <span>Data Scientist</span>
+                            <span>ML Engineer</span>
+                            <span>Data Engineer</span>
+                            <span>Chercheur IA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accord-item">
+                <div class="accord-titre">
+                    <span>☁️</span>
+                    <h3>Information Technology – Logiciels &amp; SI</h3>
+                    <span class="badge">Bac+5</span>
+                    <span class="accord-fleche">▼</span>
+                </div>
+                <div class="accord-corps">
+                    <p>Ingénierie logicielle, architecture SI, cloud computing et DevOps pour piloter des projets numériques complexes.</p>
+
+                    <div class="tableau-conteneur">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Spécialité</th>
+                                    <th>Outils &amp; compétences</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Architecture Logicielle</td>
+                                    <td>Microservices, Design Patterns, UML, SOLID</td>
+                                </tr>
+                                <tr>
+                                    <td>Cloud</td>
+                                    <td>AWS, Azure, GCP, Terraform</td>
+                                </tr>
+                                <tr>
+                                    <td>DevOps</td>
+                                    <td>Docker, Kubernetes, Jenkins, GitHub Actions</td>
+                                </tr>
+                                <tr>
+                                    <td>Management IT</td>
+                                    <td>ITIL, Scrum Master, gestion de portefeuille</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div style="margin-top: 16px;">
+                        <p><strong>Débouchés :</strong></p>
+                        <div class="tags-debouches">
+                            <span>Ingénieur DevOps</span>
+                            <span>Architecte Cloud</span>
+                            <span>Scrum Master</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ---- ADMISSIONS ---- -->
+        <div id="onglet-admissions" class="contenu-onglet">
+
+            <div class="grille-cards" style="margin-bottom: 32px;">
+                <div class="card">
+                    <div class="card-icone">🎓</div>
+                    <h3>Post-Bac (Parcoursup)</h3>
+                    <p>Accessible après le baccalauréat général ou technologique. Admission sur dossier scolaire. Bac S, STI2D recommandés.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icone">🔄</div>
+                    <h3>Admissions Parallèles</h3>
+                    <p>En Bac+1 ou Bac+2 via le concours Puissance Alpha. Pour les titulaires d'un IUT, BTS, CPGE ou L1/L2.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icone">🏢</div>
+                    <h3>Alternance</h3>
+                    <p>Contrat d'apprentissage ou professionnalisation. Rythme 3 semaines entreprise / 1 semaine école.</p>
+                </div>
+            </div>
+
+            <div class="ligne-accent"></div>
+            <h3 style="font-family: 'Montserrat', sans-serif; font-weight: 700; color: var(--bleu); margin-bottom: 20px;">Les étapes du processus</h3>
+
+            <div class="tableau-conteneur">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Étape</th>
+                            <th>Action</th>
+                            <th>Délai</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1 – Candidature</td>
+                            <td>Parcoursup ou Puissance Alpha – dépôt du dossier</td>
+                            <td>Janvier – Mars</td>
+                        </tr>
+                        <tr>
+                            <td>2 – Dossier</td>
+                            <td>Relevés de notes, lettre de motivation, projet professionnel</td>
+                            <td>Février – Avril</td>
+                        </tr>
+                        <tr>
+                            <td>3 – Entretien</td>
+                            <td>Entretien de motivation avec la commission pédagogique</td>
+                            <td>Avril – Mai</td>
+                        </tr>
+                        <tr>
+                            <td>4 – Admission</td>
+                            <td>Réponse sous 15 jours, puis inscription administrative</td>
+                            <td>Mai – Juin</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <div class="footer-grille">
+        <div class="footer-col">
+            <div class="footer-logo">
+                <svg viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M8 28 Q14 12 20 28 Z" fill="#FFFFFF"/>
+                    <text x="26" y="27" font-family="Arial" font-weight="700" font-size="18" fill="#FFFFFF">efrei</text>
+                    <line x1="26" y1="31" x2="100" y2="31" stroke="#81ECEC" stroke-width="1.5"/>
+                </svg>
+            </div>
+            <p>Grande école d'ingénieurs généralistes<br>et d'experts du numérique.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Formations</h4>
+            <a href="formations.html">Bachelors</a>
+            <a href="formations.html">Cycle Ingénieur</a>
+            <a href="formations.html">Alternance</a>
+        </div>
+        <div class="footer-col">
+            <h4>Département</h4>
+            <a href="enseignants.html">Corps enseignant</a>
+            <a href="index.html">Accueil</a>
+        </div>
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <a href="contact.html">Nous écrire</a>
+            <a href="apropos.html">À propos</a>
+        </div>
+    </div>
+    <div class="footer-bas">
+        <span>© <span class="annee-auto">2025</span> EFREI Paris – Département Informatique.</span>
+        <nav>
+            <a href="apropos.html">À propos</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
