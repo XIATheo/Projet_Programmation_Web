@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EFREI – Département Informatique</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ================================================
+     HEADER
+================================================ -->
+<header>
+    <div class="header-inner">
+
+        <!-- Logo EFREI (SVG blanc sur fond bleu) -->
+        <a href="index.html" class="logo-efrei" aria-label="EFREI Paris – Accueil">
+            <svg class="logo-svg" viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <!-- Icône dôme stylisé -->
+                <path d="M8 28 Q14 12 20 28 Z" fill="#FFFFFF"/>
+                <text x="26" y="27" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#FFFFFF">efrei</text>
+                <line x1="26" y1="31" x2="100" y2="31" stroke="#81ECEC" stroke-width="1.5"/>
+                <text x="26" y="38" font-family="Arial, sans-serif" font-size="6" fill="rgba(255,255,255,0.7)" letter-spacing="0.8">INGÉNIEURS · NUMÉRIQUE</text>
+            </svg>
+            <div class="logo-texte">
+                Département<br>Informatique
+            </div>
+        </a>
+
+        <!-- Navigation -->
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="formations.html">Formations</a>
+            <a href="enseignants.html">Enseignants</a>
+            <a href="contact.html">Contact</a>
+            <a href="apropos.html">À Propos</a>
+        </nav>
+
+        <!-- Bouton burger (mobile) -->
+        <button class="burger" aria-label="Ouvrir le menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </div>
+</header>
+
+<!-- ================================================
+     SECTION HERO
+================================================ -->
+<section class="hero">
+    <div class="hero-inner">
+        <h1>Façonner les ingénieurs<br>et experts du <span>numérique</span> de demain</h1>
+        <p>
+            Le département Informatique de l'EFREI Paris forme des ingénieurs
+            polyvalents et innovants, prêts à relever les défis du monde digital.
+        </p>
+        <div class="hero-btns">
+            <a href="formations.html" class="btn-principal">Découvrir les formations</a>
+            <a href="contact.html" class="btn-secondaire">Nous contacter</a>
+        </div>
+    </div>
+</section>
+
+<!-- ================================================
+     CHIFFRES CLÉS
+================================================ -->
+<div class="chiffres">
+    <div class="chiffres-inner">
+        <div class="chiffre-item">
+            <strong>94%</strong>
+            <span>satisfaction étudiants</span>
+        </div>
+        <div class="chiffre-item">
+            <strong>3 500+</strong>
+            <span>diplômés en activité</span>
+        </div>
+        <div class="chiffre-item">
+            <strong>120+</strong>
+            <span>entreprises partenaires</span>
+        </div>
+        <div class="chiffre-item">
+            <strong>98%</strong>
+            <span>insertion professionnelle</span>
+        </div>
+    </div>
+</div>
+
+<!-- ================================================
+     CARROUSEL
+================================================ -->
+<section>
+    <div class="section-inner">
+        <div class="ligne-accent"></div>
+        <h2 class="section-titre">La vie au département</h2>
+        <p class="section-sous-titre">Découvrez les moments forts et les actualités du département informatique</p>
+
+        <div class="carrousel">
+            <div class="carrousel-piste">
+
+                <div class="carrousel-slide">
+                    <div class="slide-icone">🏛️</div>
+                    <div class="slide-texte">
+                        <h3>Campus moderne à Villejuif</h3>
+                        <p>Des laboratoires informatiques de pointe et des espaces de coworking au cœur de l'Île-de-France.</p>
+                    </div>
+                </div>
+
+                <div class="carrousel-slide">
+                    <div class="slide-icone">🤖</div>
+                    <div class="slide-texte">
+                        <h3>Projets IA &amp; Innovation</h3>
+                        <p>Nos étudiants développent des projets ambitieux en Intelligence Artificielle avec l'accompagnement de chercheurs experts.</p>
+                    </div>
+                </div>
+
+                <div class="carrousel-slide">
+                    <div class="slide-icone">🏆</div>
+                    <div class="slide-texte">
+                        <h3>CTF Cybersécurité 2024</h3>
+                        <p>L'équipe EFREI Security remporte le 1er prix du Challenge Capture The Flag inter-écoles d'Île-de-France.</p>
+                    </div>
+                </div>
+
+                <div class="carrousel-slide">
+                    <div class="slide-icone">🤝</div>
+                    <div class="slide-texte">
+                        <h3>Forum Entreprises</h3>
+                        <p>Chaque année, plus de 80 entreprises du numérique rencontrent nos étudiants pour des stages, alternances et embauches.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carrousel-btn precedent" aria-label="Slide précédent">&#8249;</button>
+            <button class="carrousel-btn suivant" aria-label="Slide suivant">&#8250;</button>
+        </div>
+
+        <div class="carrousel-points"></div>
+    </div>
+</section>
+
+<!-- ================================================
+     NOS FORMATIONS
+================================================ -->
+<section class="bg-gris">
+    <div class="section-inner">
+        <div class="ligne-accent"></div>
+        <h2 class="section-titre">Nos programmes phares</h2>
+        <p class="section-sous-titre">Du Bachelor au cycle ingénieur, une offre complète dans le numérique</p>
+
+        <div class="grille-cards">
+
+            <div class="card">
+                <div class="card-icone">💻</div>
+                <h3>Bachelor Informatique</h3>
+                <p>Maîtrisez le développement, les réseaux et les bases de données. Disponible en initiale et en alternance.</p>
+                <span class="etiquette">Bac+3</span>
+            </div>
+
+            <div class="card">
+                <div class="card-icone">🔒</div>
+                <h3>Cybersécurité &amp; Réseaux</h3>
+                <p>Devenez expert en protection des systèmes d'information. Labs de hacking éthique et certifications reconnues.</p>
+                <span class="etiquette">Bac+3</span>
+            </div>
+
+            <div class="card">
+                <div class="card-icone">🧠</div>
+                <h3>Data Science &amp; IA</h3>
+                <p>Maîtrisez Python, Machine Learning et Big Data pour devenir Data Scientist ou ML Engineer.</p>
+                <span class="etiquette">Bac+5 Ingénieur</span>
+            </div>
+
+            <div class="card">
+                <div class="card-icone">🌐</div>
+                <h3>Développeur Web &amp; IA</h3>
+                <p>Du front-end au back-end avec l'intégration de l'IA dans les applications modernes.</p>
+                <span class="etiquette">Bac+3</span>
+            </div>
+
+        </div>
+
+        <div style="text-align: center; margin-top: 32px;">
+            <a href="formations.html" class="btn-principal">Voir toutes les formations</a>
+        </div>
+    </div>
+</section>
+
+<!-- ================================================
+     ACTUALITÉS
+================================================ -->
+<section>
+    <div class="section-inner">
+        <div class="ligne-accent"></div>
+        <h2 class="section-titre">Actualités &amp; Événements</h2>
+
+        <div class="grille-cards">
+
+            <div class="card">
+                <div class="card-icone">🎓</div>
+                <h3>Journées Portes Ouvertes</h3>
+                <p>Venez rencontrer nos équipes pédagogiques et découvrir nos installations lors de notre JPO annuelle.</p>
+                <span class="etiquette">12 Mai 2025</span>
+            </div>
+
+            <div class="card">
+                <div class="card-icone">⚡</div>
+                <h3>Hackathon 48h EFREI 2025</h3>
+                <p>24 équipes, 48 heures pour concevoir des solutions innovantes aux défis technologiques d'aujourd'hui.</p>
+                <span class="etiquette">3 Avril 2025</span>
+            </div>
+
+            <div class="card">
+                <div class="card-icone">📢</div>
+                <h3>Conférence IA &amp; Éthique</h3>
+                <p>Table ronde avec des experts de Google, Mistral et BNP Paribas sur l'IA responsable en entreprise.</p>
+                <span class="etiquette">15 Mars 2025</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================================================
+     FOOTER
+================================================ -->
+<footer>
+    <div class="footer-grille">
+
+        <div class="footer-col">
+            <div class="footer-logo">
+                <svg viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M8 28 Q14 12 20 28 Z" fill="#FFFFFF"/>
+                    <text x="26" y="27" font-family="Arial" font-weight="700" font-size="18" fill="#FFFFFF">efrei</text>
+                    <line x1="26" y1="31" x2="100" y2="31" stroke="#81ECEC" stroke-width="1.5"/>
+                </svg>
+            </div>
+            <p>Grande école d'ingénieurs généralistes<br>et d'experts du numérique, membre de<br>l'Université Paris-Panthéon-Assas.</p>
+            <p style="margin-top:10px;">30-32 Avenue de la République<br>94800 Villejuif, France</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Formations</h4>
+            <a href="formations.html">Bachelors</a>
+            <a href="formations.html">Cycle Ingénieur</a>
+            <a href="formations.html">Alternance</a>
+            <a href="formations.html">Admissions</a>
+        </div>
+
+        <div class="footer-col">
+            <h4>Département</h4>
+            <a href="enseignants.html">Corps enseignant</a>
+            <a href="enseignants.html">Recherche</a>
+            <a href="index.html">Vie étudiante</a>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <a href="contact.html">Nous écrire</a>
+            <a href="contact.html">Admissions</a>
+            <a href="contact.html">FAQ</a>
+            <a href="apropos.html">À propos</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bas">
+        <span>© <span class="annee-auto">2025</span> EFREI Paris – Département Informatique. Tous droits réservés.</span>
+        <nav>
+            <a href="apropos.html">À propos</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
